@@ -2,15 +2,7 @@
 
 ![Muhammad Sayed profile banner](https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:22c55e&height=220&section=header&text=Muhammad%20Sayed&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20at%20Adrima%20%7C%20Computer%20Science%20at%20UofT&descAlignY=58&descSize=17)
 
-# Muhammad Sayed
-
-**Software engineer at Adrima and third-year computer science student at the University of Toronto.**
-
-I build AI products and the full-stack systems behind them: document assistants that cite their sources, agents checked by code, and reports from plain-English questions.
-
 </div>
-
----
 
 ## What I Build
 
@@ -61,7 +53,7 @@ I build AI products and the full-stack systems behind them: document assistants 
 - Built an AI agent layer for AMLOS, the camera and video platform Canon is bringing from research to market, where each customer needs a custom app that takes specialists about 3 months to build.
 - Designed the agent so GPT-6.2 Astra drafts a camera design from a plain-language room description and deterministic code checks validate it before any app is generated, toward Canon's goal of about 3 weeks per app.
 - Tackled Canon's stretch goal of previewing a room before cameras are installed with a Three.js 3D simulation that shows what each camera would see, in a 3D model and real 360° views designed to come from a phone or VR scan.
-- Built for the Canon Challenge at the AI Innovator Hackathon. The repo is private because it holds Canon's challenge materials.
+- Built for the Canon Challenge at the AI Innovator Hackathon. Private repo.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
